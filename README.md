@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @anggafebrianno
 - 👀 I’m interested in Data Science, Machine Learning, Banking and Finance, Accounting and Sports
 - 🌱 I’m currently learning Python and Machine Learning
-- 📫 You can reach me through anggafebrianno@gmail.com or my twitter account @anggafebrianno
+- 📫 You can reach me through anggafebrianno@gmail.com or my X account @anggafebrianno
 
 <!---
 anggafebrianno/anggafebrianno is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.

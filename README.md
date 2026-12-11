@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @anggafebrianno
-- 👀 I’m interested in Data Science, Machine Learning, Banking and Finance, Accounting and Sprots
+- 👀 I’m interested in Data Science, Machine Learning, Banking and Finance, Accounting and Sports
 - 🌱 I’m currently learning Python and Machine Learning
 - 📫 You can reach me through anggafebrianno@gmail.com or my twitter account @anggafebrianno
 
